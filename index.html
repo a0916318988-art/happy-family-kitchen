@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>幸福五人餐桌</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background: #f7f5ed;
+    color: #344438;
+}
+header {
+    background: #426b50;
+    color: white;
+    padding: 35px 15px;
+    text-align: center;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px #00000012;
+}
+.tag {
+    color: #63836b;
+    font-size: 14px;
+}
+h2 {
+    margin-top: 10px;
+}
+summary {
+    cursor: pointer;
+    color: #426b50;
+    padding: 12px 0;
+    font-weight: bold;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍳 幸福五人餐桌</h1>
+    <p>每天三道菜，天天有新意</p>
+    <p>五個人的餐桌，一家人的幸福</p>
+</header>
+
+<main>
+
+<h2>今日推薦菜單</h2>
+<p id="today"></p>
+
+<div class="card">
+    <span class="tag">主菜｜五人份</span>
+    <h2>🍗 三杯雞</h2>
+    <p>料理時間：30分鐘</p>
+    <details>
+        <summary>查看食材與作法</summary>
+        <h3>食材</h3>
+        <p>雞腿肉800克、薑40克、蒜頭8瓣、
+        九層塔30克。</p>
+        <h3>調味料</h3>
+        <p>麻油2大匙、醬油3大匙、
+        米酒4大匙、糖1小匙。</p>
+        <h3>料理步驟</h3>
+        <ol>
+            <li>麻油爆香薑片與蒜頭。</li>
+            <li>加入雞肉翻炒至表面金黃。</li>
+            <li>加入醬油、米酒及糖。</li>
+            <li>燜煮至雞肉完全熟透並收汁。</li>
+            <li>加入九層塔拌炒即可。</li>
+        </ol>
+    </details>
+</div>
+
+<div class="card">
+    <span class="tag">蔬菜｜五人份</span>
+    <h2>🥬 蒜炒高麗菜</h2>
+    <p>料理時間：10分鐘</p>
+    <details>
+        <summary>查看食材與作法</summary>
+        <h3>食材</h3>
+        <p>高麗菜700克、蒜頭5瓣。</p>
+        <h3>調味料</h3>
+        <p>食用油1大匙、鹽適量。</p>
+        <h3>料理步驟</h3>
+        <ol>
+            <li>高麗菜洗淨切片。</li>
+            <li>熱鍋加入油及蒜末爆香。</li>
+            <li>加入高麗菜及少量水。</li>
+            <li>炒熟後加鹽調味即可。</li>
+        </ol>
+    </details>
+</div>
+
+<div class="card">
+    <span class="tag">湯品｜五人份</span>
+    <h2>🍅 番茄蛋花湯</h2>
+    <p>料理時間：15分鐘</p>
+    <details>
+        <summary>查看食材與作法</summary>
+        <h3>食材</h3>
+        <p>番茄3顆、雞蛋3顆、蔥2根。</p>
+        <h3>調味料</h3>
+        <p>水1500毫升、鹽及胡椒適量。</p>
+        <h3>料理步驟</h3>
+        <ol>
+            <li>番茄洗淨切塊。</li>
+            <li>水煮滾後加入番茄煮軟。</li>
+            <li>雞蛋打散後慢慢倒入鍋中。</li>
+            <li>蛋花煮熟後調味並撒上蔥花。</li>
+        </ol>
+    </details>
+</div>
+
+</main>
+
+<footer>
+    幸福五人餐桌 © 2026
+</footer>
+
+<script>
+document.getElementById("today").textContent =
+    new Date().toLocaleDateString("zh-TW", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        weekday: "long"
+    });
+</script>
+
+</body>
+</html>
